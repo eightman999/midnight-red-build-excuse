@@ -1,6 +1,6 @@
 import os
 
-LINE = "The build is red because the tests are jealous of my confidence."
+LINE = "The build is red because at 11:58 I renamed one variable for clarity, and it clarified that nothing else was ever holding this app together."
 
 
 def main() -> None:
